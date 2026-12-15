@@ -13,11 +13,11 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - name: Install Gradle 9.2
+      - name: Install Gradle 9.2.0
         run: |
-          wget -q https://services.gradle.org/distributions/gradle-9.2-bin.zip
-          unzip -q gradle-9.2-bin.zip
-          echo "$PWD/gradle-9.2/bin" >> $GITHUB_PATH
+          wget -q https://services.gradle.org/distributions/gradle-9.2.0-bin.zip
+          unzip -q gradle-9.2.0-bin.zip
+          echo "$PWD/gradle-9.2.0/bin" >> $GITHUB_PATH
       - name: Build
         run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
